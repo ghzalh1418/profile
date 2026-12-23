@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>غزاله العنزي | الذكاء الاصطناعي</title>
+<meta name="description" content="الصفحة الشخصية لغزاله العنزي، متخصصة في الذكاء الاصطناعي وشغوفة بالتقنية وتطوير المواقع.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:#372535;background:#fff;font:500 1rem/1.95 Cairo,Tahoma,sans-serif;--rose:#ad376a;--edge:#f3dce6}
+.wrap{width:min(1100px,89%);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus-visible{color:var(--rose)}
+header{border-bottom:1px solid var(--edge)}
+header .wrap,nav,.brand,.tag,h2,.track,.items,.item{display:flex;align-items:center}
+header .wrap{justify-content:space-between;min-height:80px}
+.brand{gap:10px;font-weight:800;font-size:1.22rem}
+.flower{width:38px;height:38px;color:#ce5887}
+nav{gap:clamp(20px,4vw,52px);font-weight:600;font-size:.96rem}
+nav a{transition:color .25s}
+.hero{background:radial-gradient(ellipse at 23% 55%,#fbdce9,transparent 41%),linear-gradient(110deg,#fff6fa,#fffafb);border-bottom:1px solid #faeaf1}
+.hero .wrap{display:grid;grid-template-columns:1.18fr 1fr;align-items:center;gap:4%;padding:54px 0}
+.tag{gap:10px;color:var(--rose);font-weight:700}
+.tag:before,h2:before{content:"";width:30px;height:3px;background:#da719b;border-radius:3px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(3rem,5.5vw,4.55rem);line-height:1.55;font-weight:800}
+h1 span{color:#c34c7d}
+p{color:#665763;font-size:1.09rem;margin:12px 0 24px;line-height:2.05}
+.track,.item{gap:10px}
+.track{width:fit-content;background:#ffeff5;border:1px solid #f5d4e2;color:#8f3059;padding:8px 17px;border-radius:30px;font-size:.92rem}
+.icon{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.art{width:100%;display:block;animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-9px)}}
+section{scroll-margin-top:20px}
+#skills{padding:46px 0 38px}
+h2{gap:12px;font-size:1.65rem;font-weight:800}
+h2:before{height:26px;width:5px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:21px}
+article{display:flex;align-items:center;gap:18px;border:1px solid var(--edge);box-shadow:0 7px 24px #79314b08;border-radius:20px;padding:28px 7%;transition:transform .32s,box-shadow .32s}
+article:hover{transform:translateY(-5px);box-shadow:0 12px 30px #a13c6817}
+article .icon{width:56px;height:56px;padding:13px;border-radius:17px;background:#ffedf4;color:var(--rose)}
+h3{font-size:1.15rem}
+#learning{display:flex;align-items:center;justify-content:space-between;background:#fff4f8;border-radius:22px;padding:30px 3%;margin-bottom:48px}
+.items{gap:16px}
+.item{background:white;border:1px solid var(--edge);border-radius:14px;padding:10px 20px;font-weight:600}
+.item svg{color:var(--rose)}
+@media(max-width:900px){
+#learning{flex-direction:column;gap:18px}
+article{flex-direction:column;gap:10px;padding:20px 5px}
+.cards{gap:12px}
+}
+@media(max-width:720px){
+header .wrap{flex-direction:column;padding:12px 0;gap:7px}
+nav{font-size:.88rem;gap:24px}
+.hero .wrap{grid-template-columns:1fr;gap:14px;padding:36px 0 12px}
+.art{max-width:300px;margin:auto}
+p{font-size:1rem;margin:8px 0 18px}
+h1{font-size:clamp(2.35rem,11vw,3.2rem)}
+.track{font-size:.82rem;padding:7px 12px;gap:6px;flex-wrap:wrap}
+#skills{padding:28px 0}
+.cards{grid-template-columns:1fr;margin-top:14px}
+article{flex-direction:row;padding:15px 20px;gap:18px}
+#learning{align-items:stretch;padding:20px}
+.items{flex-direction:column;align-items:stretch;gap:10px}
+h2{font-size:1.4rem}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*{animation:none!important;transition:none!important}
+article:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#about">
+<svg class="flower" viewBox="-22 -22 44 44" fill="currentColor" aria-hidden="true">
+<g id="petals"><ellipse cy="-11" rx="5" ry="10"/><ellipse cy="11" rx="5" ry="10"/></g>
+<use href="#petals" transform="rotate(45)"/><use href="#petals" transform="rotate(90)"/><use href="#petals" transform="rotate(135)"/>
+<circle r="4" fill="white"/></svg>غزاله العنزي</a>
+<nav aria-label="التنقل الرئيسي"><a href="#about">نبذة عني</a><a href="#skills">مهاراتي</a><a href="#learning">أتعلم الآن</a></nav>
+</div></header>
+<main>
+<section class="hero" id="about"><div class="wrap">
+<div>
+<div class="tag">الذكاء الاصطناعي</div>
+<h1>غزاله <span>العنزي</span></h1>
+<p>متخصصة في الذكاء الاصطناعي، شغوفة بالتقنية والابتكار، وأسعى إلى تطوير مهاراتي التقنية واكتساب الخبرات العملية في مجال الذكاء الاصطناعي وتطوير المواقع.</p>
+<div class="track">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></svg>
+<strong>مسار التدريب</strong> · تدريب الذكاء الاصطناعي</div>
+</div>
+<svg class="art" viewBox="-245 -200 490 400" aria-hidden="true">
+<defs>
+<linearGradient id="silk" x2="1" y2=".4"><stop stop-color="#b72663"/><stop offset=".45" stop-color="#ed77a7"/><stop offset="1" stop-color="#be336e"/></linearGradient>
+<path id="star" d="M0-18Q2-2 15 0Q2 2 0 18Q-2 2-15 0Q-2-2 0-18" fill="#d55b8b"/>
+</defs>
+<g fill="none" stroke="url(#silk)" stroke-width=".96" opacity=".85" transform="rotate(-26)">
+<ellipse rx="64.00" ry="62.00" transform="translate(137.00 0.00) rotate(0.00)"/>
+<ellipse rx="66.02" ry="61.96" transform="translate(136.90 5.72) rotate(3.21)"/>
+<ellipse rx="68.01" ry="61.82" transform="translate(136.62 11.42) rotate(6.43)"/>
+<ellipse rx="69.95" ry="61.60" transform="translate(136.14 17.10) rotate(9.64)"/>
+<ellipse rx="71.81" ry="61.29" transform="translate(135.47 22.73) rotate(12.86)"/>
+<ellipse rx="73.58" ry="60.89" transform="translate(134.61 28.30) rotate(16.07)"/>
+<ellipse rx="75.22" ry="60.42" transform="translate(133.57 33.80) rotate(19.29)"/>
+<ellipse rx="76.73" ry="59.86" transform="translate(132.33 39.21) rotate(22.50)"/>
+<ellipse rx="78.07" ry="59.22" transform="translate(130.91 44.52) rotate(25.71)"/>
+<ellipse rx="79.24" ry="58.51" transform="translate(129.31 49.72) rotate(28.93)"/>
+<ellipse rx="80.22" ry="57.73" transform="translate(127.53 54.79) rotate(32.14)"/>
+<ellipse rx="80.99" ry="56.88" transform="translate(125.57 59.72) rotate(35.36)"/>
+<ellipse rx="81.55" ry="55.98" transform="translate(123.43 64.49) rotate(38.57)"/>
+<ellipse rx="81.89" ry="55.01" transform="translate(121.12 69.11) rotate(41.79)"/>
+<ellipse rx="82.00" ry="54.00" transform="translate(118.65 73.55) rotate(45.00)"/>
+<ellipse rx="81.89" ry="52.94" transform="translate(116.00 77.81) rotate(48.21)"/>
+<ellipse rx="81.55" ry="51.85" transform="translate(113.19 81.88) rotate(51.43)"/>
+<ellipse rx="80.99" ry="50.72" transform="translate(110.23 85.75) rotate(54.64)"/>
+<ellipse rx="80.22" ry="49.56" transform="translate(107.11 89.41) rotate(57.86)"/>
+<ellipse rx="79.24" ry="48.38" transform="translate(103.84 92.85) rotate(61.07)"/>
+<ellipse rx="78.07" ry="47.20" transform="translate(100.43 96.08) rotate(64.29)"/>
+<ellipse rx="76.73" ry="46.00" transform="translate(96.87 99.07) rotate(67.50)"/>
+<ellipse rx="75.22" ry="44.80" transform="translate(93.18 101.84) rotate(70.71)"/>
+<ellipse rx="73.58" ry="43.62" transform="translate(89.36 104.37) rotate(73.93)"/>
+<ellipse rx="71.81" ry="42.44" transform="translate(85.42 106.67) rotate(77.14)"/>
+<ellipse rx="69.95" ry="41.28" transform="translate(81.35 108.72) rotate(80.36)"/>
+<ellipse rx="68.01" ry="40.15" transform="translate(77.17 110.54) rotate(83.57)"/>
+<ellipse rx="66.02" ry="39.06" transform="translate(72.89 112.11) rotate(86.79)"/>
+<ellipse rx="64.00" ry="38.00" transform="translate(68.50 113.45) rotate(90.00)"/>
+<ellipse rx="61.98" ry="36.99" transform="translate(64.02 114.55) rotate(93.21)"/>
+<ellipse rx="59.99" ry="36.02" transform="translate(59.44 115.41) rotate(96.43)"/>
+<ellipse rx="58.05" ry="35.12" transform="translate(54.79 116.03) rotate(99.64)"/>
+<ellipse rx="56.19" ry="34.27" transform="translate(50.05 116.43) rotate(102.86)"/>
+<ellipse rx="54.42" ry="33.49" transform="translate(45.25 116.60) rotate(106.07)"/>
+<ellipse rx="52.78" ry="32.78" transform="translate(40.38 116.55) rotate(109.29)"/>
+<ellipse rx="51.27" ry="32.14" transform="translate(35.46 116.29) rotate(112.50)"/>
+<ellipse rx="49.93" ry="31.58" transform="translate(30.49 115.81) rotate(115.71)"/>
+<ellipse rx="48.76" ry="31.11" transform="translate(25.47 115.14) rotate(118.93)"/>
+<ellipse rx="47.78" ry="30.71" transform="translate(20.42 114.27) rotate(122.14)"/>
+<ellipse rx="47.01" ry="30.40" transform="translate(15.34 113.21) rotate(125.36)"/>
+<ellipse rx="46.45" ry="30.18" transform="translate(10.24 111.97) rotate(128.57)"/>
+<ellipse rx="46.11" ry="30.04" transform="translate(5.12 110.57) rotate(131.79)"/>
+<ellipse rx="46.00" ry="30.00" transform="translate(0.00 109.00) rotate(135.00)"/>
+<ellipse rx="46.11" ry="30.04" transform="translate(-5.12 107.28) rotate(138.21)"/>
+<ellipse rx="46.45" ry="30.18" transform="translate(-10.24 105.42) rotate(141.43)"/>
+<ellipse rx="47.01" ry="30.40" transform="translate(-15.34 103.42) rotate(144.64)"/>
+<ellipse rx="47.78" ry="30.71" transform="translate(-20.42 101.30) rotate(147.86)"/>
+<ellipse rx="48.76" ry="31.11" transform="translate(-25.47 99.06) rotate(151.07)"/>
+<ellipse rx="49.93" ry="31.58" transform="translate(-30.49 96.72) rotate(154.29)"/>
+<ellipse rx="51.27" ry="32.14" transform="translate(-35.46 94.29) rotate(157.50)"/>
+<ellipse rx="52.78" ry="32.78" transform="translate(-40.38 91.76) rotate(160.71)"/>
+<ellipse rx="54.42" ry="33.49" transform="translate(-45.25 89.17) rotate(163.93)"/>
+<ellipse rx="56.19" ry="34.27" transform="translate(-50.05 86.50) rotate(167.14)"/>
+<ellipse rx="58.05" ry="35.12" transform="translate(-54.79 83.78) rotate(170.36)"/>
+<ellipse rx="59.99" ry="36.02" transform="translate(-59.44 81.01) rotate(173.57)"/>
+<ellipse rx="61.98" ry="36.99" transform="translate(-64.02 78.19) rotate(176.79)"/>
+<ellipse rx="64.00" ry="38.00" transform="translate(-68.50 75.34) rotate(180.00)"/>
+<ellipse rx="66.02" ry="39.06" transform="translate(-72.89 72.47) rotate(183.21)"/>
+<ellipse rx="68.01" ry="40.15" transform="translate(-77.17 69.58) rotate(186.43)"/>
+<ellipse rx="69.95" ry="41.28" transform="translate(-81.35 66.68) rotate(189.64)"/>
+<ellipse rx="71.81" ry="42.44" transform="translate(-85.42 63.77) rotate(192.86)"/>
+<ellipse rx="73.58" ry="43.62" transform="translate(-89.36 60.86) rotate(196.07)"/>
+<ellipse rx="75.22" ry="44.80" transform="translate(-93.18 57.96) rotate(199.29)"/>
+<ellipse rx="76.73" ry="46.00" transform="translate(-96.87 55.07) rotate(202.50)"/>
+<ellipse rx="78.07" ry="47.20" transform="translate(-100.43 52.20) rotate(205.71)"/>
+<ellipse rx="79.24" ry="48.38" transform="translate(-103.84 49.35) rotate(208.93)"/>
+<ellipse rx="80.22" ry="49.56" transform="translate(-107.11 46.51) rotate(212.14)"/>
+<ellipse rx="80.99" ry="50.72" transform="translate(-110.23 43.70) rotate(215.36)"/>
+<ellipse rx="81.55" ry="51.85" transform="translate(-113.19 40.92) rotate(218.57)"/>
+<ellipse rx="81.89" ry="52.94" transform="translate(-116.00 38.17) rotate(221.79)"/>
+<ellipse rx="82.00" ry="54.00" transform="translate(-118.65 35.45) rotate(225.00)"/>
+<ellipse rx="81.89" ry="55.01" transform="translate(-121.12 32.76) rotate(228.21)"/>
+<ellipse rx="81.55" ry="55.98" transform="translate(-123.43 30.09) rotate(231.43)"/>
+<ellipse rx="80.99" ry="56.88" transform="translate(-125.57 27.46) rotate(234.64)"/>
+<ellipse rx="80.22" ry="57.73" transform="translate(-127.53 24.86) rotate(237.86)"/>
+<ellipse rx="79.24" ry="58.51" transform="translate(-129.31 22.28) rotate(241.07)"/>
+<ellipse rx="78.07" ry="59.22" transform="translate(-130.91 19.74) rotate(244.29)"/>
+<ellipse rx="76.73" ry="59.86" transform="translate(-132.33 17.21) rotate(247.50)"/>
+<ellipse rx="75.22" ry="60.42" transform="translate(-133.57 14.71) rotate(250.71)"/>
+<ellipse rx="73.58" ry="60.89" transform="translate(-134.61 12.23) rotate(253.93)"/>
+<ellipse rx="71.81" ry="61.29" transform="translate(-135.47 9.76) rotate(257.14)"/>
+<ellipse rx="69.95" ry="61.60" transform="translate(-136.14 7.31) rotate(260.36)"/>
+<ellipse rx="68.01" ry="61.82" transform="translate(-136.62 4.87) rotate(263.57)"/>
+<ellipse rx="66.02" ry="61.96" transform="translate(-136.90 2.43) rotate(266.79)"/>
+<ellipse rx="64.00" ry="62.00" transform="translate(-137.00 0.00) rotate(270.00)"/>
+<ellipse rx="61.98" ry="61.96" transform="translate(-136.90 -2.43) rotate(273.21)"/>
+<ellipse rx="59.99" ry="61.82" transform="translate(-136.62 -4.87) rotate(276.43)"/>
+<ellipse rx="58.05" ry="61.60" transform="translate(-136.14 -7.31) rotate(279.64)"/>
+<ellipse rx="56.19" ry="61.29" transform="translate(-135.47 -9.76) rotate(282.86)"/>
+<ellipse rx="54.42" ry="60.89" transform="translate(-134.61 -12.23) rotate(286.07)"/>
+<ellipse rx="52.78" ry="60.42" transform="translate(-133.57 -14.71) rotate(289.29)"/>
+<ellipse rx="51.27" ry="59.86" transform="translate(-132.33 -17.21) rotate(292.50)"/>
+<ellipse rx="49.93" ry="59.22" transform="translate(-130.91 -19.74) rotate(295.71)"/>
+<ellipse rx="48.76" ry="58.51" transform="translate(-129.31 -22.28) rotate(298.93)"/>
+<ellipse rx="47.78" ry="57.73" transform="translate(-127.53 -24.86) rotate(302.14)"/>
+<ellipse rx="47.01" ry="56.88" transform="translate(-125.57 -27.46) rotate(305.36)"/>
+<ellipse rx="46.45" ry="55.98" transform="translate(-123.43 -30.09) rotate(308.57)"/>
+<ellipse rx="46.11" ry="55.01" transform="translate(-121.12 -32.76) rotate(311.79)"/>
+<ellipse rx="46.00" ry="54.00" transform="translate(-118.65 -35.45) rotate(315.00)"/>
+<ellipse rx="46.11" ry="52.94" transform="translate(-116.00 -38.17) rotate(318.21)"/>
+<ellipse rx="46.45" ry="51.85" transform="translate(-113.19 -40.92) rotate(321.43)"/>
+<ellipse rx="47.01" ry="50.72" transform="translate(-110.23 -43.70) rotate(324.64)"/>
+<ellipse rx="47.78" ry="49.56" transform="translate(-107.11 -46.51) rotate(327.86)"/>
+<ellipse rx="48.76" ry="48.38" transform="translate(-103.84 -49.35) rotate(331.07)"/>
+<ellipse rx="49.93" ry="47.20" transform="translate(-100.43 -52.20) rotate(334.29)"/>
+<ellipse rx="51.27" ry="46.00" transform="translate(-96.87 -55.07) rotate(337.50)"/>
+<ellipse rx="52.78" ry="44.80" transform="translate(-93.18 -57.96) rotate(340.71)"/>
+<ellipse rx="54.42" ry="43.62" transform="translate(-89.36 -60.86) rotate(343.93)"/>
+<ellipse rx="56.19" ry="42.44" transform="translate(-85.42 -63.77) rotate(347.14)"/>
+<ellipse rx="58.05" ry="41.28" transform="translate(-81.35 -66.68) rotate(350.36)"/>
+<ellipse rx="59.99" ry="40.15" transform="translate(-77.17 -69.58) rotate(353.57)"/>
+<ellipse rx="61.98" ry="39.06" transform="translate(-72.89 -72.47) rotate(356.79)"/>
+<ellipse rx="64.00" ry="38.00" transform="translate(-68.50 -75.34) rotate(360.00)"/>
+<ellipse rx="66.02" ry="36.99" transform="translate(-64.02 -78.19) rotate(363.21)"/>
+<ellipse rx="68.01" ry="36.02" transform="translate(-59.44 -81.01) rotate(366.43)"/>
+<ellipse rx="69.95" ry="35.12" transform="translate(-54.79 -83.78) rotate(369.64)"/>
+<ellipse rx="71.81" ry="34.27" transform="translate(-50.05 -86.50) rotate(372.86)"/>
+<ellipse rx="73.58" ry="33.49" transform="translate(-45.25 -89.17) rotate(376.07)"/>
+<ellipse rx="75.22" ry="32.78" transform="translate(-40.38 -91.76) rotate(379.29)"/>
+<ellipse rx="76.73" ry="32.14" transform="translate(-35.46 -94.29) rotate(382.50)"/>
+<ellipse rx="78.07" ry="31.58" transform="translate(-30.49 -96.72) rotate(385.71)"/>
+<ellipse rx="79.24" ry="31.11" transform="translate(-25.47 -99.06) rotate(388.93)"/>
+<ellipse rx="80.22" ry="30.71" transform="translate(-20.42 -101.30) rotate(392.14)"/>
+<ellipse rx="80.99" ry="30.40" transform="translate(-15.34 -103.42) rotate(395.36)"/>
+<ellipse rx="81.55" ry="30.18" transform="translate(-10.24 -105.42) rotate(398.57)"/>
+<ellipse rx="81.89" ry="30.04" transform="translate(-5.12 -107.28) rotate(401.79)"/>
+<ellipse rx="82.00" ry="30.00" transform="translate(-0.00 -109.00) rotate(405.00)"/>
+<ellipse rx="81.89" ry="30.04" transform="translate(5.12 -110.57) rotate(408.21)"/>
+<ellipse rx="81.55" ry="30.18" transform="translate(10.24 -111.97) rotate(411.43)"/>
+<ellipse rx="80.99" ry="30.40" transform="translate(15.34 -113.21) rotate(414.64)"/>
+<ellipse rx="80.22" ry="30.71" transform="translate(20.42 -114.27) rotate(417.86)"/>
+<ellipse rx="79.24" ry="31.11" transform="translate(25.47 -115.14) rotate(421.07)"/>
+<ellipse rx="78.07" ry="31.58" transform="translate(30.49 -115.81) rotate(424.29)"/>
+<ellipse rx="76.73" ry="32.14" transform="translate(35.46 -116.29) rotate(427.50)"/>
+<ellipse rx="75.22" ry="32.78" transform="translate(40.38 -116.55) rotate(430.71)"/>
+<ellipse rx="73.58" ry="33.49" transform="translate(45.25 -116.60) rotate(433.93)"/>
+<ellipse rx="71.81" ry="34.27" transform="translate(50.05 -116.43) rotate(437.14)"/>
+<ellipse rx="69.95" ry="35.12" transform="translate(54.79 -116.03) rotate(440.36)"/>
+<ellipse rx="68.01" ry="36.02" transform="translate(59.44 -115.41) rotate(443.57)"/>
+<ellipse rx="66.02" ry="36.99" transform="translate(64.02 -114.55) rotate(446.79)"/>
+<ellipse rx="64.00" ry="38.00" transform="translate(68.50 -113.45) rotate(450.00)"/>
+<ellipse rx="61.98" ry="39.06" transform="translate(72.89 -112.11) rotate(453.21)"/>
+<ellipse rx="59.99" ry="40.15" transform="translate(77.17 -110.54) rotate(456.43)"/>
+<ellipse rx="58.05" ry="41.28" transform="translate(81.35 -108.72) rotate(459.64)"/>
+<ellipse rx="56.19" ry="42.44" transform="translate(85.42 -106.67) rotate(462.86)"/>
+<ellipse rx="54.42" ry="43.62" transform="translate(89.36 -104.37) rotate(466.07)"/>
+<ellipse rx="52.78" ry="44.80" transform="translate(93.18 -101.84) rotate(469.29)"/>
+<ellipse rx="51.27" ry="46.00" transform="translate(96.87 -99.07) rotate(472.50)"/>
+<ellipse rx="49.93" ry="47.20" transform="translate(100.43 -96.08) rotate(475.71)"/>
+<ellipse rx="48.76" ry="48.38" transform="translate(103.84 -92.85) rotate(478.93)"/>
+<ellipse rx="47.78" ry="49.56" transform="translate(107.11 -89.41) rotate(482.14)"/>
+<ellipse rx="47.01" ry="50.72" transform="translate(110.23 -85.75) rotate(485.36)"/>
+<ellipse rx="46.45" ry="51.85" transform="translate(113.19 -81.88) rotate(488.57)"/>
+<ellipse rx="46.11" ry="52.94" transform="translate(116.00 -77.81) rotate(491.79)"/>
+<ellipse rx="46.00" ry="54.00" transform="translate(118.65 -73.55) rotate(495.00)"/>
+<ellipse rx="46.11" ry="55.01" transform="translate(121.12 -69.11) rotate(498.21)"/>
+<ellipse rx="46.45" ry="55.98" transform="translate(123.43 -64.49) rotate(501.43)"/>
+<ellipse rx="47.01" ry="56.88" transform="translate(125.57 -59.72) rotate(504.64)"/>
+<ellipse rx="47.78" ry="57.73" transform="translate(127.53 -54.79) rotate(507.86)"/>
+<ellipse rx="48.76" ry="58.51" transform="translate(129.31 -49.72) rotate(511.07)"/>
+<ellipse rx="49.93" ry="59.22" transform="translate(130.91 -44.52) rotate(514.29)"/>
+<ellipse rx="51.27" ry="59.86" transform="translate(132.33 -39.21) rotate(517.50)"/>
+<ellipse rx="52.78" ry="60.42" transform="translate(133.57 -33.80) rotate(520.71)"/>
+<ellipse rx="54.42" ry="60.89" transform="translate(134.61 -28.30) rotate(523.93)"/>
+<ellipse rx="56.19" ry="61.29" transform="translate(135.47 -22.73) rotate(527.14)"/>
+<ellipse rx="58.05" ry="61.60" transform="translate(136.14 -17.10) rotate(530.36)"/>
+<ellipse rx="59.99" ry="61.82" transform="translate(136.62 -11.42) rotate(533.57)"/>
+<ellipse rx="61.98" ry="61.96" transform="translate(136.90 -5.72) rotate(536.79)"/>
+</g>
+<use href="#star" x="-170" y="-106"/><use href="#star" transform="translate(-145 -127) scale(.48)"/>
+<use href="#star" x="170" y="104"/><use href="#star" transform="translate(112 -168) scale(.5)"/>
+</svg>
+</div></section>
+<section class="wrap" id="skills">
+<h2>مهاراتي</h2>
+<div class="cards">
+<article><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.8"/><path d="m16 16 6 6M7 12v-2m3 2V6m3 6V8"/></svg><h3>التفكير التحليلي</h3></article>
+<article><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4M12 17v-6m-2-2 2 2 2-2"/></svg><h3>حل المشكلات</h3></article>
+<article><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 4v14q6-1 10 2 4-3 10-2V4q-6-1-10 2v14"/></svg><h3>التعلم المستمر</h3></article>
+</div></section>
+<section class="wrap" id="learning">
+<h2>ماذا أتعلم الآن؟</h2>
+<div class="items">
+<div class="item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></svg>تطوير المواقع</div>
+<div class="item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="6" cy="19" r="2.5"/><path d="M6 8v8m0-2c7 0 12 0 12-5"/></svg><span>استخدام <bdi>GitHub</bdi></span></div>
+</div></section>
+</main>
+</body>
+</html>
