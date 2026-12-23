@@ -43,7 +43,10 @@ h2:before{height:26px;width:5px}
 article{display:flex;align-items:center;gap:18px;border:1px solid var(--edge);box-shadow:0 7px 24px #79314b08;border-radius:20px;padding:28px 7%;transition:transform .32s,box-shadow .32s}
 article:hover{transform:translateY(-5px);box-shadow:0 12px 30px #a13c6817}
 article .icon{width:56px;height:56px;padding:13px;border-radius:17px;background:#ffedf4;color:var(--rose)}
-h3{font-size:1.15rem}
+#skills article{flex-direction:column;align-items:flex-start;gap:10px;padding:24px}
+#skills h3{font-size:1.1rem;line-height:1.65}
+#skills h3 bdi{display:block;font-size:.92rem;color:var(--rose);font-weight:600}
+#skills p{font-size:.95rem;line-height:1.85;margin:0}
 #learning{display:flex;align-items:center;justify-content:space-between;background:#fff4f8;border-radius:22px;padding:30px 3%;margin-bottom:48px}
 .items{gap:16px}
 .item{background:white;border:1px solid var(--edge);border-radius:14px;padding:10px 20px;font-weight:600}
@@ -276,9 +279,28 @@ article:hover{transform:none}
 <section class="wrap" id="skills">
 <h2>مهاراتي</h2>
 <div class="cards">
-<article><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.8"/><path d="m16 16 6 6M7 12v-2m3 2V6m3 6V8"/></svg><h3>التفكير التحليلي</h3></article>
-<article><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4M12 17v-6m-2-2 2 2 2-2"/></svg><h3>حل المشكلات</h3></article>
-<article><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q8 3 2 4v14q6-1 10 2 4-3 10-2V4q-6-1-10 2v14"/></svg><h3>التعلم المستمر</h3></article>
+<article>
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+<path d="M6 6l4 4m-4 8 4-4m4-4 4-4m-4 8 4 4"/>
+<circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/>
+</svg>
+<h3>أساسيات تعلم الآلة <bdi lang="en">(Machine Learning)</bdi></h3>
+<p>فهم كيف تتعلم النماذج من الأمثلة للتعرّف على الأنماط وتوقّع النتائج.</p>
+</article>
+<article>
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+<path d="M3 3v18h18M8 17v-4m5 4V9m5 8v-6M7 8l5-5 5 3 4-4"/>
+</svg>
+<h3>تحليل البيانات باستخدام <bdi lang="en">Python</bdi></h3>
+<p>تنظيف البيانات واستكشافها وعرضها في رسوم بيانية توضّح الاتجاهات.</p>
+</article>
+<article>
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+<path d="M13 4H5a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h1v2l5-2h7a3 3 0 0 0 3-3v-6M6 9l3 3-3 3m6 0h4M18 1q0 5 5 5-5 0-5 5 0-5-5-5 5 0 5-5Z"/>
+</svg>
+<h3>هندسة الأوامر <bdi lang="en">(Prompt Engineering)</bdi></h3>
+<p>صياغة تعليمات واضحة وتحديد السياق لتحسين دقة إجابات نماذج الذكاء الاصطناعي.</p>
+</article>
 </div></section>
 <section class="wrap" id="learning">
 <h2>ماذا أتعلم الآن؟</h2>
